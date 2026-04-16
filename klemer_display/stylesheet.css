@@ -1,0 +1,10 @@
+@font-face {
+    font-family: 'Klemer Display DEMO';
+    src: url('KlemerDisplayDEMO-Regular.woff2') format('woff2'),
+        url('KlemerDisplayDEMO-Regular.woff') format('woff'),
+        url('KlemerDisplayDEMO-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
